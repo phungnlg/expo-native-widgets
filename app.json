@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Native Widgets",
+    "slug": "expo-native-widgets",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "nativewidgets",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "bundleIdentifier": "com.phungnlg.nativewidgets",
+      "entitlements": {
+        "com.apple.security.application-groups": ["group.com.phungnlg.nativewidgets"]
+      }
+    },
+    "android": {
+      "package": "com.phungnlg.nativewidgets"
+    },
+    "plugins": [
+      "expo-router",
+      "./plugins/with-ios-widget.js",
+      "./plugins/with-android-widget.js"
+    ]
+  }
+}
